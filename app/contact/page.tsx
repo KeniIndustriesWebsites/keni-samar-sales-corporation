@@ -51,10 +51,10 @@ export default function ContactPage() {
                         Send us an email anytime and we'll get back to you promptly
                       </p>
                       <a
-                        href="mailto:amit@samarsalescoroporation.com"
+                        href="mailto:amit@samarsalesCoroporation.com"
                         className="text-lg font-semibold text-primary hover:text-accent transition-colors duration-200 hover:underline"
                       >
-                        amit@samarsalescoroporation.com
+                        amit@samarsalesCoroporation.com
                       </a>
                     </div>
                   </div>

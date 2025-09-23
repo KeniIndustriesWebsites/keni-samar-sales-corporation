@@ -24,10 +24,10 @@ export function ContactSection() {
               <h3 className="text-2xl font-semibold text-foreground mb-4">Email Us</h3>
               <p className="text-lg text-muted-foreground mb-6">Get quotes, product information, and support</p>
               <a
-                href="mailto:amit@samarsalescoroporation.com"
+                href="mailto:amit@samarsalesCoroporation.com"
                 className="text-xl font-medium text-accent hover:text-primary transition-colors duration-200"
               >
-                amit@samarsalescoroporation.com
+                amit@samarsalesCoroporation.com
               </a>
             </CardContent>
           </Card>

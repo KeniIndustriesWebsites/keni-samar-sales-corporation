@@ -23,7 +23,7 @@ export function HeroSection() {
         <div className={`transition-all duration-1000 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
           <h1 className="font-playfair text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-light text-foreground mb-6 text-balance leading-tight">
             Premium Parcel
-            <span className="block text-accent font-normal">Packaging & Stamps</span>
+            <span className="block text-accent font-normal">Packaging</span>
           </h1>
         </div>
 
@@ -31,7 +31,7 @@ export function HeroSection() {
           className={`transition-all duration-1000 delay-300 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}
         >
           <p className="text-lg md:text-xl lg:text-2xl text-muted-foreground mb-8 md:mb-12 max-w-3xl mx-auto text-pretty leading-relaxed px-4">
-            Samar Sales Corporation is your trusted partner for premium parcel packaging supplies, postal stamps, and
+            Samar Sales Coroporation is your trusted partner for premium parcel packaging supplies, postal stamps, and
             shipping solutions for businesses of all sizes.
           </p>
         </div>

@@ -16,7 +16,7 @@ export default function AboutPage() {
           <div className="text-center max-w-4xl mx-auto">
             <Badge className="mb-4 text-sm px-4 py-2">Established Excellence</Badge>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance">
-              About <span className="text-primary">Samar Sales</span> Corporation
+              About <span className="text-primary">Samar Sales</span> Coroporation
             </h1>
             <p className="text-xl text-muted-foreground mb-8 text-pretty">
               Your premier partner in comprehensive parcel packaging and postal solutions, delivering excellence across
@@ -56,7 +56,7 @@ export default function AboutPage() {
 
               <div className="space-y-6">
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Samar Sales Corporation stands as a beacon of reliability in the parcel packaging industry. We've
+                  Samar Sales Coroporation stands as a beacon of reliability in the parcel packaging industry. We've
                   built our reputation on understanding that every package tells a story, and every shipment carries
                   someone's trust.
                 </p>
@@ -84,7 +84,7 @@ export default function AboutPage() {
               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-accent/20 rounded-2xl transform rotate-3" />
               <img
                 src="/modern-warehouse-packaging-facility.jpg"
-                alt="Samar Sales Corporation modern facility"
+                alt="Samar Sales Coroporation modern facility"
                 className="relative rounded-2xl shadow-2xl w-full transform -rotate-1 hover:rotate-0 transition-transform duration-500"
               />
               <div className="absolute -bottom-6 -right-6 bg-background border border-border rounded-lg p-4 shadow-lg">

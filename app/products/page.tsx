@@ -10,6 +10,7 @@ import { Input } from "@/components/ui/input"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Search, Package, Mail, Shield, Truck } from "lucide-react"
 import Link from "next/link"
+import { convertUSDtoINR } from "@/lib/utils"
 
 const products = [
   {
@@ -281,7 +282,7 @@ export default function ProductsPage() {
                   </div>
                   <div className="flex items-center justify-between mb-2">
                     <Badge variant="secondary">{product.category}</Badge>
-                    <span className="text-lg font-bold text-primary">{product.price}</span>
+                    <span className="text-lg font-bold text-primary">{convertUSDtoINR(product.price)}</span>
                   </div>
                   <CardTitle className="text-lg">{product.name}</CardTitle>
                   <CardDescription className="text-sm">{product.description}</CardDescription>

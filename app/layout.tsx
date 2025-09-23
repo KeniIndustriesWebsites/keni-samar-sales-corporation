@@ -14,7 +14,7 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: "Samar Sales Corporation - Premium Parcel Packaging & Postal Solutions",
+  title: "Samar Sales Coroporation - Premium Parcel Packaging & Postal Solutions",
   description:
     "Leading provider of comprehensive parcel packaging supplies, postal products, and shipping solutions. Quality packaging materials, competitive pricing, and expert service for businesses nationwide.",
   generator: "v0.app",

@@ -9,14 +9,14 @@ export function Footer() {
               <div className="w-8 h-8 bg-primary-foreground/20 rounded-sm flex items-center justify-center">
                 <span className="text-primary-foreground font-bold text-sm">S</span>
               </div>
-              <span className="font-bold text-xl">Samar Sales Corporation</span>
+              <span className="font-bold text-xl">Samar Sales Coroporation</span>
             </div>
             <p className="text-primary-foreground/80 mb-6 max-w-md leading-relaxed">
               Your trusted partner for premium parcel packaging supplies, postal stamps, and shipping solutions for
               businesses of all sizes.
             </p>
             <div className="text-sm text-primary-foreground/60">
-              © 2025 Samar Sales Corporation. All rights reserved.
+              © 2025 Samar Sales Coroporation. All rights reserved.
             </div>
           </div>
 
