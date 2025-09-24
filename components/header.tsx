@@ -16,8 +16,8 @@ export function Header() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <div className="w-8 h-8 bg-primary rounded-sm flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-sm">S</span>
+            <div className="w-10 h-10 bg-primary rounded-sm flex items-center justify-center">
+              <img src="/logo.png" alt="Samar Sales Coroporation" className="w-full h-full object-contain bg-amber-50" />
             </div>
             <span className="font-bold text-lg md:text-xl text-foreground">Samar Sales Coroporation</span>
           </Link>

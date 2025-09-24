@@ -1,10 +1,21 @@
+"use client"
+
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Mail, Clock, MessageCircle, Send } from "lucide-react"
 
+
+
+import { useState, useEffect } from "react"
+
 export default function ContactPage() {
+  const [isVisible, setIsVisible] = useState(false)
+
+  useEffect(() => {
+    setIsVisible(true)
+  }, [])
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -13,7 +24,7 @@ export default function ContactPage() {
       <section className="pt-24 pb-16 bg-gradient-to-br from-primary/10 via-accent/5 to-primary/5 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('/parcel-logistics-warehouse.jpg')] bg-cover bg-center opacity-10" />
         <div className="container mx-auto px-4 md:px-6 relative">
-          <div className="text-center max-w-4xl mx-auto">
+          <div className={`text-center max-w-4xl mx-auto transition-all duration-1000 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <Badge className="mb-4 text-sm px-4 py-2">Get In Touch</Badge>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance">
               Contact <span className="text-primary">Our Team</span>
@@ -30,14 +41,14 @@ export default function ContactPage() {
       <section className="py-20">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-16">
+            <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
               <h2 className="text-3xl font-bold text-foreground mb-4">Let's Start a Conversation</h2>
               <p className="text-lg text-muted-foreground">
                 We're here to help with all your parcel packaging and postal needs
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div className={`grid grid-cols-1 md:grid-cols-2 gap-8 mb-16 transition-all duration-1000 delay-300 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
               {/* Primary Contact */}
               <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-0 bg-gradient-to-br from-primary/5 to-accent/5">
                 <CardContent className="p-8">
@@ -127,7 +138,7 @@ export default function ContactPage() {
       {/* FAQ Section */}
       <section className="py-20 bg-muted/30">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
+          <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <Badge variant="outline" className="mb-4">
               FAQ
             </Badge>
@@ -137,7 +148,7 @@ export default function ContactPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+          <div className={`grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto transition-all duration-1000 delay-300 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <Card className="hover:shadow-lg transition-all duration-300">
               <CardHeader>
                 <CardTitle className="text-xl flex items-center gap-3">

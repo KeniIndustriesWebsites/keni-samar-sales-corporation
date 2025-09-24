@@ -6,8 +6,8 @@ export function Footer() {
           {/* Company Info */}
           <div className="md:col-span-2">
             <div className="flex items-center space-x-2 mb-6">
-              <div className="w-8 h-8 bg-primary-foreground/20 rounded-sm flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-sm">S</span>
+              <div className="w-10 h-10 bg-primary-foreground/20 rounded-sm flex items-center justify-center">
+                <img src="/logo.png" alt="Samar Sales Coroporation" className="w-full h-full object-contain bg-primary" />
               </div>
               <span className="font-bold text-xl">Samar Sales Coroporation</span>
             </div>

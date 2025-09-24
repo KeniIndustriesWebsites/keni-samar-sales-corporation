@@ -8,26 +8,35 @@ export function cn(...inputs: ClassValue[]) {
 // Approximate USD to INR conversion rate
 const USD_TO_INR_RATE = 83;
 
-export function convertUSDtoINR(usdPrice: string): string {
-  if (usdPrice === "Free with service") return "Free with service";
+export function formatPrice(price: string): string {
+  if (price === "Free with service") return "Free with service";
   
-  // Handle price ranges (e.g., "$0.85 - $3.50")
-  if (usdPrice.includes("-")) {
-    const [min, max] = usdPrice.split("-").map(p => parseFloat(p.replace("$", "").trim()));
-    const minInr = Math.round(min * USD_TO_INR_RATE);
-    const maxInr = Math.round(max * USD_TO_INR_RATE);
-    return `₹${minInr} - ₹${maxInr}`;
+  // If already in INR format, return as is
+  if (price.includes("₹")) return price;
+  
+  // Handle USD prices
+  if (price.includes("$")) {
+    // Handle price ranges (e.g., "$0.85 - $3.50")
+    if (price.includes("-")) {
+      const [min, max] = price.split("-").map(p => parseFloat(p.replace("$", "").trim()));
+      const minInr = Math.round(min * USD_TO_INR_RATE);
+      const maxInr = Math.round(max * USD_TO_INR_RATE);
+      return `₹${minInr} - ₹${maxInr}`;
+    }
+    
+    // Handle single prices with "each" (e.g., "$0.68 each")
+    if (price.includes("each")) {
+      const priceValue = parseFloat(price.replace("$", "").replace(" each", ""));
+      const inrPrice = Math.round(priceValue * USD_TO_INR_RATE);
+      return `₹${inrPrice} each`;
+    }
+    
+    // Handle regular prices
+    const priceValue = parseFloat(price.replace("$", ""));
+    const inrPrice = Math.round(priceValue * USD_TO_INR_RATE);
+    return `₹${inrPrice}`;
   }
   
-  // Handle single prices with "each" (e.g., "$0.68 each")
-  if (usdPrice.includes("each")) {
-    const price = parseFloat(usdPrice.replace("$", "").replace(" each", ""));
-    const inrPrice = Math.round(price * USD_TO_INR_RATE);
-    return `₹${inrPrice} each`;
-  }
-  
-  // Handle regular prices
-  const price = parseFloat(usdPrice.replace("$", ""));
-  const inrPrice = Math.round(price * USD_TO_INR_RATE);
-  return `₹${inrPrice}`;
+  // Return original price if no conversion needed
+  return price;
 }

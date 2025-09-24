@@ -1,3 +1,6 @@
+"use client"
+
+import { useState, useEffect } from "react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Badge } from "@/components/ui/badge"
@@ -5,6 +8,11 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Award, Users, Clock, Shield, Truck, Star } from "lucide-react"
 
 export default function AboutPage() {
+  const [isVisible, setIsVisible] = useState(false)
+
+  useEffect(() => {
+    setIsVisible(true)
+  }, [])
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -13,7 +21,7 @@ export default function AboutPage() {
       <section className="pt-24 pb-16 bg-gradient-to-br from-primary/10 via-accent/5 to-primary/5 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('/parcel-logistics-warehouse.jpg')] bg-cover bg-center opacity-10" />
         <div className="container mx-auto px-4 md:px-6 relative">
-          <div className="text-center max-w-4xl mx-auto">
+          <div className={`text-center max-w-4xl mx-auto transition-all duration-1000 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <Badge className="mb-4 text-sm px-4 py-2">Established Excellence</Badge>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance">
               About <span className="text-primary">Samar Sales</span> Coroporation
@@ -22,7 +30,7 @@ export default function AboutPage() {
               Your premier partner in comprehensive parcel packaging and postal solutions, delivering excellence across
               every shipment since our founding.
             </p>
-            <div className="flex flex-wrap justify-center gap-4 text-sm">
+            <div className={`flex flex-wrap justify-center gap-4 text-sm transition-all duration-1000 delay-300 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
               <div className="flex items-center gap-2 bg-background/80 backdrop-blur-sm rounded-full px-4 py-2">
                 <Award className="h-4 w-4 text-primary" />
                 <span>Industry Leader</span>
@@ -43,7 +51,7 @@ export default function AboutPage() {
       {/* Company Story with Visual Appeal */}
       <section className="py-20">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className={`grid grid-cols-1 lg:grid-cols-2 gap-16 items-center transition-all duration-1000 delay-500 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <div className="space-y-8">
               <div>
                 <Badge variant="outline" className="mb-4">
@@ -101,7 +109,7 @@ export default function AboutPage() {
       {/* Values Section with Enhanced Design */}
       <section className="py-20 bg-gradient-to-br from-muted/30 to-muted/10">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
+          <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <Badge variant="outline" className="mb-4">
               Core Values
             </Badge>
@@ -112,7 +120,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className={`grid grid-cols-1 md:grid-cols-3 gap-8 transition-all duration-1000 delay-300 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <Card className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-0 bg-background/80 backdrop-blur-sm">
               <CardContent className="p-8 text-center">
                 <div className="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
@@ -158,14 +166,14 @@ export default function AboutPage() {
       {/* Statistics with Visual Impact */}
       <section className="py-20">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
+          <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <Badge variant="outline" className="mb-4">
               By The Numbers
             </Badge>
             <h2 className="text-4xl font-bold text-foreground mb-6">Proven Track Record</h2>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div className={`grid grid-cols-2 md:grid-cols-4 gap-8 transition-all duration-1000 delay-300 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <div className="text-center group">
               <div className="relative mb-4">
                 <div className="text-5xl md:text-6xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform duration-300">
@@ -217,7 +225,7 @@ export default function AboutPage() {
       <section className="py-20 bg-gradient-to-br from-primary/5 to-accent/5 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('/parcel-logistics-warehouse.jpg')] bg-cover bg-center opacity-5" />
         <div className="container mx-auto px-4 md:px-6 relative">
-          <div className="max-w-5xl mx-auto text-center">
+          <div className={`max-w-5xl mx-auto text-center transition-all duration-1000 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
             <Badge className="mb-6">Our Mission</Badge>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8 text-balance">
               Empowering Your Success Through <span className="text-primary">Exceptional Packaging</span>
@@ -229,7 +237,7 @@ export default function AboutPage() {
               satisfaction.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-1000 delay-300 ${isVisible ? "animate-fade-in-up opacity-100" : "opacity-0"}`}>
               <a
                 href="/products"
                 className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-accent transition-colors duration-200 hover:scale-105 transform"
